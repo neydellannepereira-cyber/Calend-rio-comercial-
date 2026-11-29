@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap" rel="stylesheet">
     <title>Calendário Comercial 2026 | Farmácia Indiana</title>
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
@@ -159,6 +160,30 @@
         @media (max-width: 768px) { .bn-title { font-size: 1.6rem; } .bn-banner { padding: 1rem; border-radius: 14px; } .bn-chip { font-size: 0.75rem; } }
         #novembro .calendar-cell.black-day, #novembro-digital .calendar-cell.black-day { background: linear-gradient(135deg, #fafaf9 0%, #e7e5e4 100%) !important; border: 2px solid #d4a017 !important; }
         #novembro .calendar-cell.bdb, #novembro-digital .calendar-cell.bdb { background: linear-gradient(135deg, #e7e5e4 0%, #d6d3d1 100%) !important; border: 2.5px solid #b8860b !important; box-shadow: 0 0 0 3px rgba(250,204,21,0.25); }
+        /* ===== TEMA VERÃO ENTRE A GENTE (só aba de dezembro) ===== */
+        .month-tab[data-month="dezembro"] { background: #ffd60a !important; color: #4a1530 !important; border: 2px solid #4a1530 !important; }
+        .month-tab[data-month="dezembro"].active { background: #4a1530 !important; color: #ffd60a !important; box-shadow: 0 6px 20px rgba(74,21,48,0.35) !important; }
+        .vr-banner { position: relative; overflow: hidden; background-color: #ffd60a; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 10 C150 40 175 110 100 190 C25 110 50 40 100 10Z' fill='%23ffe55c'/%3E%3Cpath d='M100 30 L100 180' stroke='%23ffd000' stroke-width='5'/%3E%3C/svg%3E"), url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cpath d='M100 10 C150 40 175 110 100 190 C25 110 50 40 100 10Z' fill='%23ffe55c'/%3E%3Cpath d='M100 30 L100 180' stroke='%23ffd000' stroke-width='5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 260px, 180px; background-position: right -40px top -60px, right 190px bottom -90px; color: #4a1530; border-radius: 20px; padding: 1.4rem 1.6rem; margin-bottom: 1.25rem; }
+        .vr-text { position: relative; }
+        .vr-kicker { font-size: 0.78rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 800; color: #4a1530; opacity: 0.8; }
+        .vr-title { font-family: 'Bagel Fat One', 'Cooper Black', Georgia, serif; font-size: 2.8rem; line-height: 1; margin: 0.35rem 0 0.4rem; color: #4a1530; }
+        .vr-title span { font-size: 1.3rem; color: #f07c1b; margin-left: 0.4rem; vertical-align: middle; }
+        .vr-tag { font-size: 0.9rem; font-weight: 600; margin-bottom: 0.9rem; }
+        .vr-chips { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+        .vr-chip { font-size: 0.85rem; font-weight: 700; padding: 0.4rem 0.75rem; border-radius: 999px; background: #4a1530; color: #ffd60a; }
+        @media (max-width: 768px) { .vr-title { font-size: 2rem; } .vr-title span { font-size: 1rem; display: block; margin: 0.2rem 0 0; } .vr-banner { padding: 1rem; border-radius: 14px; background-size: 180px, 120px; } .vr-chip { font-size: 0.75rem; } }
+        /* ===== ALVO DA SEMANA (aba de dezembro) ===== */
+        .as-box { background: #ffffff; border: 1.5px solid #fecaca; border-radius: 16px; padding: 1rem 1.2rem; margin-bottom: 1.25rem; }
+        .as-head { display: flex; align-items: center; gap: 0.7rem; margin-bottom: 0.7rem; }
+        .as-ico { font-size: 1.6rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #fef2f2; display: flex; align-items: center; justify-content: center; }
+        .as-title { font-size: 1.1rem; font-weight: 800; color: #b91c1c; }
+        .as-sub { font-size: 0.78rem; color: #64748b; font-weight: 600; }
+        .as-row { display: grid; grid-template-columns: 130px 1fr auto; gap: 0.8rem; align-items: center; padding: 0.55rem 0.2rem; border-top: 1px solid #f1f5f9; font-size: 0.9rem; }
+        .as-data { font-weight: 800; color: #1e293b; }
+        .as-prod { font-weight: 700; color: #334155; }
+        .as-vazio { color: #94a3b8; font-style: italic; font-weight: 600; }
+        .as-funcao { font-size: 0.75rem; font-weight: 700; color: #b91c1c; background: #fef2f2; border-radius: 999px; padding: 0.25rem 0.6rem; white-space: nowrap; }
+        @media (max-width: 768px) { .as-row { grid-template-columns: 1fr; gap: 0.2rem; } .as-fun { margin-top: 0.15rem; } }
     </style>
 </head>
 <body>
@@ -183,6 +208,7 @@
                 <button class="month-tab" data-month="setembro">🍃 Setembro</button>
                 <button class="month-tab" data-month="outubro">🎀 Outubro</button>
                 <button class="month-tab" data-month="novembro">🖤 Novembro</button>
+                <button class="month-tab" data-month="dezembro">☀️ Dezembro</button>
                 <button class="month-tab digital" data-month="fevereiro-digital">📱 Fev Digital</button>
                 <button class="month-tab digital" data-month="marco-digital">📱 Mar Digital</button>
                 <button class="month-tab digital" data-month="abril-digital">📱 Abr Digital</button>
@@ -803,6 +829,80 @@
             </div>
         </section>
 
+        <!-- ==================== DEZEMBRO COMERCIAL ==================== -->
+        <section class="month-view" id="dezembro">
+            <div class="vr-banner"><div class="vr-text"><div class="vr-kicker">Indiana • Dezembro 2026</div><div class="vr-title">VERÃO <span>entre a gente</span></div><div class="vr-tag">Mais encontros, mais histórias, mais motivos para aproveitar</div><div class="vr-chips"><span class="vr-chip">☀️ Campanha de Verão 01/12 a 03/01</span><span class="vr-chip">🎄 Especial de Natal 21 a 27/12</span><span class="vr-chip">⭐ Dia D 10/12 e 22/12</span></div></div></div>
+            <div class="as-box"><div class="as-head"><span class="as-ico">🎯</span><div><div class="as-title">Alvo da Semana MP</div><div class="as-sub">Ação de vendas da semana</div></div></div><div class="as-row"><div class="as-data">29/11 a 05/12</div><div class="as-prod">Família Vitaminas IMUNE</div><div class="as-fun"><span class="as-funcao">Todas as funções</span></div></div><div class="as-row"><div class="as-data">06/12 a 12/12</div><div class="as-prod">Batata Cronns</div><div class="as-fun"></div></div><div class="as-row"><div class="as-data">13/12 a 19/12</div><div class="as-prod">Sabonete Líquido Aurye e Sveda</div><div class="as-fun"></div></div><div class="as-row"><div class="as-data">20/12 a 26/12</div><div class="as-prod"><span class="as-vazio">A definir</span></div><div class="as-fun"></div></div><div class="as-row"><div class="as-data">27/12 a 02/01</div><div class="as-prod">Família Escovas Dentais Oral Nexter</div><div class="as-fun"><span class="as-funcao">Todas as funções</span></div></div></div>
+            <div class="calendar-section">
+                <div class="calendar-header">
+                    <div class="calendar-day-header weekend">Domingo</div><div class="calendar-day-header">Segunda</div><div class="calendar-day-header">Terça</div><div class="calendar-day-header">Quarta</div><div class="calendar-day-header">Quinta</div><div class="calendar-day-header">Sexta</div><div class="calendar-day-header weekend">Sábado</div>
+                </div>
+                <div class="calendar-grid">
+                    
+<div class="calendar-cell" style="background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important; border: 1.5px dashed #94a3b8;"><div class="cell-date weekend" style="color:#94a3b8;">29</div><div class="cell-events"><span class="cell-event" style="background:#ffffff;color:#b91c1c;border:1.5px solid #dc2626;font-weight:800;hyphens:none;-webkit-hyphens:none;">🎯 Alvo da Semana: Família Vitaminas IMUNE</span><span class="cell-event" style="background:#e2e8f0;color:#64748b;">🛍️ Black Friday - Lâmina + CMP</span><span class="cell-event" style="background:#e2e8f0;color:#64748b;">💥 Black das Blacks</span><div style="font-size:0.7rem;color:#94a3b8;margin-top:4px;font-weight:700;">↑ NOV</div></div></div>
+<div class="calendar-cell" style="background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%) !important; border: 1.5px dashed #94a3b8;"><div class="cell-date" style="color:#94a3b8;">30</div><div class="cell-events"><span class="cell-event" style="background:#e2e8f0;color:#64748b;">🛍️ Black Friday - Lâmina + CMP</span><span class="cell-event" style="background:#e2e8f0;color:#64748b;">💥 Black das Blacks</span><div style="font-size:0.7rem;color:#94a3b8;margin-top:4px;font-weight:700;">↑ NOV</div></div></div>
+<div class="calendar-cell"><div class="cell-date">1</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">2</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">3</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">4</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date weekend">5</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+                    
+<div class="calendar-cell"><div class="cell-date weekend">6</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffffff;color:#b91c1c;border:1.5px solid #dc2626;font-weight:800;hyphens:none;-webkit-hyphens:none;">🎯 Alvo da Semana: Batata Cronns</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">7</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">8</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:transparent;color:#dc2626;font-style:italic;font-weight:700;box-shadow:none;padding:2px 0;">📍 Feriado - TO</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">9</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">10</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-mp">⭐ Dia D Marca Própria</span><span class="cell-event ev-generico">💊 Dia do Genérico</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS + Festival de Limpeza</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">11</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-generico">💊 Dia do Genérico</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS + Festival de Limpeza</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date weekend">12</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS + Festival de Limpeza</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+                    
+<div class="calendar-cell"><div class="cell-date weekend">13</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event" style="background:#ffffff;color:#b91c1c;border:1.5px solid #dc2626;font-weight:800;hyphens:none;-webkit-hyphens:none;">🎯 Alvo da Semana: Sabonete Líquido Aurye e Sveda</span><span class="cell-event ev-dermo">✨ Semana do Dermo</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS + Festival de Limpeza</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">14</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">15</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">16</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte I</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">17</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">18</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date weekend">19</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+                    
+<div class="calendar-cell"><div class="cell-date weekend">20</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event ev-vitaminas">💪 Semana do Suplemento + Vitaminas</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">21</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">22</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event ev-mp">⭐ 2° Dia D Marca Própria</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">23</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">24</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event ev-fds">🔥 Oferta FDS (presentes e chocolates)</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell feriado-bg"><div class="cell-date feriado">25</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event ev-fds">🔥 Oferta FDS (presentes e chocolates)</span><span class="cell-event" style="background:transparent;color:#dc2626;font-style:italic;font-weight:700;box-shadow:none;padding:2px 0;">🎄 Feriado - Natal</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date weekend">26</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event ev-fds">🔥 Oferta FDS (presentes e chocolates)</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+                    
+<div class="calendar-cell"><div class="cell-date weekend">27</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffffff;color:#b91c1c;border:1.5px solid #dc2626;font-weight:800;hyphens:none;-webkit-hyphens:none;">🎯 Alvo da Semana: Família Escovas Dentais Oral Nexter</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#dc2626;color:#ffffff;">🎄 Especial de Natal</span><span class="cell-event ev-fds">🔥 Oferta FDS (presentes e chocolates)</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">28</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">29</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">30</div><div class="cell-events"><span class="cell-event ev-encarte">📰 Encarte II + CMP</span><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#d1d5db;color:#374151;">🏷️ Lâmina 180 Dias (excesso)</span></div></div>
+<div class="calendar-cell"><div class="cell-date">31</div><div class="cell-events"><span class="cell-event" style="background:#ffd60a;color:#4a1530;font-weight:800;">☀️ Campanha de Verão</span><span class="cell-event ev-fds">🔥 Oferta FDS</span></div></div>
+<div class="calendar-cell" style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important; border: 1.5px dashed #f59e0b;"><div class="cell-date" style="color:#b45309;">1/01</div><div class="cell-events"><span class="cell-event" style="background:#fef3c7;color:#92400e;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#fef3c7;color:#92400e;">🔥 Oferta FDS</span><div style="font-size:0.7rem;color:#b45309;margin-top:4px;font-weight:700;">↓ JANEIRO</div></div></div>
+<div class="calendar-cell" style="background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%) !important; border: 1.5px dashed #f59e0b;"><div class="cell-date weekend" style="color:#b45309;">2/01</div><div class="cell-events"><span class="cell-event" style="background:#fef3c7;color:#92400e;">☀️ Campanha de Verão</span><span class="cell-event" style="background:#fef3c7;color:#92400e;">🔥 Oferta FDS</span><div style="font-size:0.7rem;color:#b45309;margin-top:4px;font-weight:700;">↓ JANEIRO</div></div></div>
+                </div>
+            </div>
+            <div class="timeline-section">
+                <h3 class="section-title">📋 Resumo das Campanhas - Dezembro 2026</h3>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-dates">01 - 16</div><div class="timeline-name">📰 Encarte I</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">01 - 30</div><div class="timeline-name">🏷️ Lâmina 180 Dias (excesso)</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">01/12 - 03/01</div><div class="timeline-name">☀️ Campanha de Verão</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">03 - 06</div><div class="timeline-name">🔥 Oferta FDS</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">07 - 13</div><div class="timeline-name">✨ Semana do Dermo</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">08</div><div class="timeline-name">📍 Feriado - TO</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">10</div><div class="timeline-name">⭐ Dia D Marca Própria</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">10 - 11</div><div class="timeline-name">💊 Dia do Genérico</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">10 - 13</div><div class="timeline-name">🔥 Oferta FDS + Festival de Limpeza</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">14 - 20</div><div class="timeline-name">💪 Semana do Suplemento + Vitaminas</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">17 - 20</div><div class="timeline-name">🔥 Oferta FDS</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">17 - 30</div><div class="timeline-name">📰 Encarte II + CMP</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">21 - 27</div><div class="timeline-name">🎄 Especial de Natal</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">22</div><div class="timeline-name">⭐ 2° Dia D Marca Própria</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">24 - 27</div><div class="timeline-name">🔥 Oferta FDS (presentes e chocolates)</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">25</div><div class="timeline-name">🎄 Feriado - Natal</div></div>
+                    <div class="timeline-item"><div class="timeline-dates">31/12 - 03/01</div><div class="timeline-name">🔥 Oferta FDS</div></div>
+                </div>
+            </div>
+        </section>
         <!-- ==================== FEVEREIRO DIGITAL ==================== -->
         <section class="month-view" id="fevereiro-digital">
             <div class="calendar-section">
@@ -1251,6 +1351,8 @@
                 <div class="legend-item"><span>💥</span> Black das Blacks</div>
                 <div class="legend-item"><span>📸</span> Live Black Instagram</div>
                 <div class="legend-item"><span>📺</span> Live Shopee</div>
+                <div class="legend-item"><span>🎄</span> Especial de Natal</div>
+                <div class="legend-item"><span>🎯</span> Alvo da Semana MP</div>
             </div>
         </section>
     </main>
@@ -1282,7 +1384,7 @@
     </script>
     <script>
         (function () {
-            const VERSION = '20261118-v24';
+            const VERSION = '20261129-v27';
             const KEY = 'cal_ver';
             const stored = localStorage.getItem(KEY);
             if (stored !== VERSION) {
